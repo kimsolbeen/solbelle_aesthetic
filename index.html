@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover" />
   <title>솔벨르 에스테틱 · 대표원장 김솔빈</title>
-  <meta name="description" content="용인 처인구 문제성 피부 전문 1:1 프라이빗 에스테틱 솔벨르. 대표원장 김솔빈의 꼼꼼 압출, 멜라 색소 지우개, 슈퍼젝션 하이엔드 케어." />
+  <meta name="description" content="용인 처인구 문제성 피부 전문 1:1 프라이빗 에스테틱 솔벨르. 대표원장 김솔빈의 꼼꼼 압출, 씨파우더, 슈퍼젝션, 멜라 색소 지우개, 바디 케어와 시술 전후 사진·홈케어 코칭·예약 안내." />
   <meta property="og:title" content="솔벨르 에스테틱 · 대표원장 김솔빈" />
   <meta property="og:description" content="100% 1:1 예약제 · 네이버 평점 5.0 · 12월 연말 빅 이벤트 진행 중" />
   <meta name="theme-color" content="#FFFFFF" />
   <style>
     :root {
-      --sky-brand: #8DBBE0;
-      --sky-50: #F6FAFD;
-      --sky-100: #EAF4FB;
+      --sky-brand: #97BEDD;
+      --sky-50: #F8FBFE;
+      --sky-100: #EAF3FB;
       --sky-200: #CFE5F5;
       --sky-400: #6BA9D8;
       --sky-500: #4A90C7;
@@ -21,6 +21,7 @@
       --ink-700: #425263;
       --ink-500: #7B8B9C;
       --ink-300: #B0BECB;
+      --navy: #1E2C3A;
       --surface: rgba(255, 255, 255, 0.94);
       --border: #E3EEF6;
       --holiday: #E05353;
@@ -292,6 +293,7 @@
     /* Sections */
     .section {
       padding: 28px 18px 2px;
+      scroll-margin-top: 54px;
     }
 
     .section-head-row {
@@ -310,7 +312,8 @@
       color: var(--ink-900);
     }
 
-    .section-title span.light {
+    .section-title span.light,
+    .section-title .light {
       font-weight: 400;
       color: var(--ink-700);
     }
@@ -369,6 +372,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 8px;
     }
 
     .sig-badge {
@@ -512,6 +516,321 @@
       font-size: 12px;
       color: var(--ink-700);
       word-break: keep-all;
+    }
+
+    /* Before & After Gallery */
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      scrollbar-width: none;
+    }
+
+    .filter-pills::-webkit-scrollbar { display: none; }
+
+    .filter-btn {
+      flex: 0 0 auto;
+      min-height: 36px;
+      padding: 0 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink-700);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+
+    .filter-btn.active {
+      background: var(--sky-500);
+      color: #fff;
+      border-color: var(--sky-500);
+    }
+
+    .case-grid {
+      column-count: 2;
+      column-gap: 10px;
+    }
+
+    .case-card {
+      display: block;
+      width: 100%;
+      break-inside: avoid;
+      -webkit-column-break-inside: avoid;
+      page-break-inside: avoid;
+      margin: 0 0 10px;
+      padding: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      cursor: zoom-in;
+      text-align: left;
+      font-family: inherit;
+      transition: transform 0.12s ease;
+    }
+
+    .case-card:active { transform: scale(0.985); }
+
+    .case-thumb {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: var(--sky-100);
+    }
+
+    .case-cap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 8px 10px 9px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-700);
+      line-height: 1.35;
+      word-break: keep-all;
+    }
+
+    .case-cap .tag {
+      flex: 0 0 auto;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--sky-600);
+      background: var(--sky-100);
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Homecare Coaching */
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .step-item {
+      display: flex;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-num {
+      flex: 0 0 28px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--sky-100);
+      border: 1px solid var(--sky-200);
+      color: var(--sky-600);
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink-900);
+      margin: 2px 0 3px;
+    }
+
+    .step-desc {
+      font-size: 12.5px;
+      color: var(--ink-700);
+      margin: 0;
+      word-break: keep-all;
+      line-height: 1.6;
+    }
+
+    .code-chip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--sky-50);
+      border: 1px dashed var(--sky-200);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin: 10px 0 12px;
+    }
+
+    .code-chip .label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-500);
+    }
+
+    .code-chip .code {
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--ink-900);
+    }
+
+    .howto-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--ink-700);
+      line-height: 1.72;
+      word-break: keep-all;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 40px 14px 14px;
+      position: relative;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink-900);
+      line-height: 1.45;
+      word-break: keep-all;
+      min-height: 44px;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::marker { content: ""; }
+
+    .faq-item summary .q-mark {
+      color: var(--sky-500);
+      font-weight: 800;
+      margin-right: 5px;
+    }
+
+    .faq-item summary::after {
+      content: "＋";
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--sky-500);
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .faq-item[open] summary { color: var(--sky-600); }
+    .faq-item[open] summary::after { content: "－"; }
+
+    .faq-a {
+      margin: 0;
+      padding: 12px 14px 14px;
+      border-top: 1px dashed var(--border);
+      font-size: 13px;
+      color: var(--ink-700);
+      line-height: 1.66;
+      word-break: keep-all;
+    }
+
+    /* Booking & Deposit */
+    .pay-card {
+      background: linear-gradient(135deg, #1E2C3A 0%, #273A4D 100%);
+      border: 1px solid rgba(139, 194, 232, 0.28);
+      border-radius: 18px;
+      padding: 16px;
+      color: #fff;
+      box-shadow: 0 12px 26px rgba(25, 42, 58, 0.16);
+      text-align: center;
+    }
+
+    .pay-badge {
+      display: inline-block;
+      background: #7CC0E8;
+      color: #132332;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .pay-bank {
+      margin-top: 10px;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      color: #FFFFFF;
+    }
+
+    .pay-holder {
+      margin-top: 2px;
+      font-size: 12px;
+      color: #B8D3E9;
+    }
+
+    .pay-desc {
+      margin: 8px 0 0;
+      font-size: 12.5px;
+      color: rgba(241, 246, 250, 0.9);
+      word-break: keep-all;
+    }
+
+    .rule-list { padding: 2px 0; }
+
+    .rule-item {
+      display: flex;
+      gap: 10px;
+      padding: 13px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .rule-item:last-child { border-bottom: none; }
+
+    .rule-num {
+      flex: 0 0 24px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--sky-100);
+      border: 1px solid var(--sky-200);
+      color: var(--sky-600);
+      font-size: 11px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    .rule-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--ink-900);
+      margin: 0 0 2px;
+    }
+
+    .rule-text {
+      font-size: 12.5px;
+      color: var(--ink-700);
+      margin: 0;
+      word-break: keep-all;
+      line-height: 1.6;
     }
 
     /* Reviews */
@@ -728,6 +1047,7 @@
       gap: 7px;
       font-size: 13px;
       color: var(--ink-700);
+      word-break: keep-all;
     }
 
     .map-btns {
@@ -905,6 +1225,97 @@
       padding: 6px 4px;
     }
 
+    /* Before & After Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 22, 34, 0.92);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 12px calc(14px + env(safe-area-inset-bottom));
+      z-index: 110;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lb-top {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 2px 10px;
+      color: #E6F1FA;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .lb-close {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lb-img {
+      display: block;
+      max-width: 100%;
+      max-height: 68vh;
+      border-radius: 14px;
+      background: #0d1822;
+      object-fit: contain;
+      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .lb-cap {
+      margin-top: 10px;
+      color: #EAF3FB;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: center;
+      word-break: keep-all;
+    }
+
+    .lb-nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-top: 10px;
+    }
+
+    .lb-arrow {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      font-size: 17px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lb-count {
+      min-width: 56px;
+      text-align: center;
+      color: #9EC3DE;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
     .toast {
       position: fixed;
       bottom: 84px;
@@ -964,7 +1375,7 @@
         <div class="hero-photo-card">
           <div class="hero-overlay">
             <p class="hero-quote">
-              10년 경력 대표원장 김솔빈이 직접 상담하고 케어하는<br />
+              100% 1:1 예약제 · 대표원장 김솔빈이 직접 상담하고 케어하는<br />
               용인 처인구 <strong>문제성 피부의 마지막 정착지</strong>
             </p>
             <div class="hero-stats">
@@ -1010,7 +1421,11 @@
       <nav class="quick-nav" aria-label="섹션 바로가기">
         <a class="nav-pill" href="#philosophy">원장 철학</a>
         <a class="nav-pill" href="#signature">시그니처</a>
-        <a class="nav-pill" href="#menu">메뉴·가격</a>
+        <a class="nav-pill" href="#menu">시술·가격</a>
+        <a class="nav-pill" href="#cases">전후 사진</a>
+        <a class="nav-pill" href="#homecare">홈코칭</a>
+        <a class="nav-pill" href="#faq">FAQ</a>
+        <a class="nav-pill" href="#booking">예약·방문</a>
         <a class="nav-pill" href="#reviews">리얼 후기</a>
         <a class="nav-pill" href="#holiday">휴무표</a>
         <a class="nav-pill" href="#location">오시는 길</a>
@@ -1046,14 +1461,14 @@
         <div class="sig-list">
           <article class="sig-card">
             <div class="sig-eyebrow">
-              <span>ACNE & EXTRACTION</span>
+              <span>ACNE &amp; EXTRACTION</span>
               <span class="sig-badge">압출 맛집</span>
             </div>
-            <h3 class="sig-name">문제성 피부 1:1 맞춤 & 꼼꼼 압출</h3>
+            <h3 class="sig-name">문제성 피부 1:1 맞춤 &amp; 꼼꼼 압출</h3>
             <p class="sig-desc">
               여드름, 모낭염, 블랙헤드, 좁쌀, 예민 피부까지 작은 씨앗 하나 남기지 않는 저자극 압출과 진정·장벽 케어를 조합합니다.
             </p>
-            <a class="sig-link" href="https://www.instagram.com/sol_belle_/" target="_blank" rel="noopener">시술 사례 보기 ↗</a>
+            <a class="sig-link" href="#cases">시술 전후 사진 보기 ↓</a>
           </article>
 
           <article class="sig-card">
@@ -1065,7 +1480,7 @@
             <p class="sig-desc">
               네온가스 방식을 적용한 차세대 멜라닌 케어로, 레이저·화학적 자극을 줄이면서 흑자·기미·잡티를 맑게 정리합니다.
             </p>
-            <a class="sig-link" href="https://www.instagram.com/sol_belle_/" target="_blank" rel="noopener">시술 사례 보기 ↗</a>
+            <a class="sig-link" href="#cases">시술 전후 사진 보기 ↓</a>
           </article>
 
           <article class="sig-card">
@@ -1077,7 +1492,7 @@
             <p class="sig-desc">
               엑소좀, 레티나로이드, 히알루론산 등 피부 고민에 맞춘 프리미엄 고기능 앰플로 피부 세포를 어리게 하여 동안케어로 국내뿐만 아니라 해외까지 입점한 에스테틱 최초 하이엔드 케어입니다.
             </p>
-            <a class="sig-link" href="https://www.instagram.com/sol_belle_/" target="_blank" rel="noopener">시술 사례 보기 ↗</a>
+            <a class="sig-link" href="#cases">시술 전후 사진 보기 ↓</a>
           </article>
 
           <article class="sig-card">
@@ -1089,25 +1504,26 @@
             <p class="sig-desc">
               독보적인 화이트 스피큘 필링으로 각질 부담은 낮추고, 등드름 압출·붉은 흔적·팔 오돌토돌 모공각화를 매끈하게 가꿉니다.
             </p>
-            <a class="sig-link" href="https://m.place.naver.com/place/1489661617/booking?entry=ple" target="_blank" rel="noopener">예약 안내 보기 ↗</a>
+            <a class="sig-link" href="#cases">바디 케어 사진 보기 ↓</a>
           </article>
         </div>
       </section>
 
-      <!-- Menu & Price -->
+      <!-- Care Info & Price -->
       <section class="section" id="menu">
-        <div class="section-eyebrow">MENU & PRICE</div>
+        <div class="section-eyebrow">CARE INFO &amp; PRICE</div>
         <div class="section-head-row" style="margin-bottom: 10px;">
-          <h2 class="section-title">메뉴 · 가격표</h2>
-          <span class="section-right">부가세 별도/별도 안내</span>
+          <h2 class="section-title">시술 정보 <span class="light">&amp; 가격표</span></h2>
+          <span class="section-right">100% 1:1 예약제</span>
         </div>
 
         <div class="tabs" role="tablist">
-          <button class="tab-btn active" data-tab="acne" type="button">첫방문·여드름</button>
-          <button class="tab-btn" data-tab="super" type="button">슈퍼젝션</button>
-          <button class="tab-btn" data-tab="mela" type="button">색소·멜라즈마</button>
-          <button class="tab-btn" data-tab="body" type="button">바디케어</button>
-          <button class="tab-btn" data-tab="member" type="button">회원권·패키지</button>
+          <button class="tab-btn active" data-tab="acne" type="button">첫방문·1:1 맞춤</button>
+          <button class="tab-btn" data-tab="special" type="button">씨파우더·슈퍼젝션</button>
+          <button class="tab-btn" data-tab="maint" type="button">유지관리</button>
+          <button class="tab-btn" data-tab="body" type="button">바디 케어</button>
+          <button class="tab-btn" data-tab="mela" type="button">색소 지우개</button>
+          <button class="tab-btn" data-tab="member" type="button">멤버십 회원권</button>
         </div>
 
         <div class="card">
@@ -1115,153 +1531,474 @@
             <div class="price-row">
               <div>
                 <div class="price-name">🎁 연말 빅 이벤트 여드름 6회 패키지</div>
-                <div class="price-sub">신규 한정 · 현금가 기준(부가세 10% 별도) · ~12/31</div>
+                <div class="price-sub">신규 한정 · 현금가 기준 · ~12/31</div>
               </div>
               <div class="price-val"><span class="price-strike">900,000원</span>600,000원</div>
             </div>
             <div class="price-row">
               <div>
-                <div class="price-name">첫방문 퍼스널케어 6회 패키지</div>
-                <div class="price-sub">피부 판독 + 매회 컨디션별 1:1 맞춤 관리</div>
+                <div class="price-name">첫방문 25만원 할인 6회 패키지</div>
+                <div class="price-sub">1:1 맞춤 관리 6회 · 압출 전체 포함 · 회당 1~2시간</div>
               </div>
               <div class="price-val"><span class="price-strike">900,000원</span>650,000원</div>
             </div>
             <div class="price-row">
               <div>
-                <div class="price-name">여드름 1:1 맞춤 케어 (1회)</div>
-                <div class="price-sub">꼼꼼 압출 + 진정·재생 풀케어 (약 90~120분)</div>
+                <div class="price-name">1:1 맞춤 관리 (1회)</div>
+                <div class="price-sub">소요 1~2시간 · 압출 전체 포함<br />수분 · 재생 · 진정 · 피지 · 각질 · 블랙헤드 · 요철 풀 관리</div>
               </div>
               <div class="price-val">150,000원</div>
             </div>
           </div>
 
-          <div class="price-panel" id="tab-super">
+          <div class="price-panel" id="tab-special">
             <div class="price-row">
               <div>
-                <div class="price-name">슈퍼젝션 엑소좀</div>
-                <div class="price-sub">고농축 재생 · 광채 · 피부 장벽 집중</div>
-              </div>
-              <div class="price-val">450,000원</div>
-            </div>
-            <div class="price-row">
-              <div>
-                <div class="price-name">슈퍼젝션 레티나로이드</div>
-                <div class="price-sub">모공·피부결·탄력 리뉴얼</div>
-              </div>
-              <div class="price-val">400,000원</div>
-            </div>
-            <div class="price-row">
-              <div>
-                <div class="price-name">슈퍼젝션 블루</div>
-                <div class="price-sub">진정·수분·장벽 밸런스</div>
-              </div>
-              <div class="price-val">350,000원</div>
-            </div>
-            <div class="price-row">
-              <div>
-                <div class="price-name">슈젝 MTS / 프로포라 MTS</div>
-                <div class="price-sub">피부 고민별 맞춤 MTS 프로그램</div>
-              </div>
-              <div class="price-val">300,000 / 200,000원</div>
-            </div>
-          </div>
-
-          <div class="price-panel" id="tab-mela">
-            <div class="price-row">
-              <div>
-                <div class="price-name">멜라즈마 색소 지우개</div>
-                <div class="price-sub">방문 상담 후 부위·범위에 따라 결정 (10~50만원대)</div>
-              </div>
-              <div class="price-val">480,000원</div>
-            </div>
-            <div class="price-row">
-              <div>
-                <div class="price-name">흑자 1개 제거</div>
-                <div class="price-sub">네온가스 방식 국소 색소 케어</div>
-              </div>
-              <div class="price-val">100,000원</div>
-            </div>
-            <div class="price-row">
-              <div>
-                <div class="price-name">미백관리 (1회)</div>
-                <div class="price-sub">톤업·색소침착 완화 케어</div>
-              </div>
-              <div class="price-val">150,000원</div>
-            </div>
-            <div class="price-row">
-              <div>
-                <div class="price-name">리터치 (얼굴 전체 / 1부위)</div>
-                <div class="price-sub">사후 색소 완성도 케어</div>
-              </div>
-              <div class="price-val">250,000 / 50,000원</div>
-            </div>
-            <div class="price-row">
-              <div>
-                <div class="price-name">쥐젖 · 사마귀</div>
-                <div class="price-sub">개당 국소 정리</div>
-              </div>
-              <div class="price-val">5,000원</div>
-            </div>
-          </div>
-
-          <div class="price-panel" id="tab-body">
-            <div class="price-row">
-              <div>
-                <div class="price-name">등 트러블 케어 (1회)</div>
-                <div class="price-sub">화이트 스피큘 필링 + 등드름 압출 + 흔적 케어</div>
+                <div class="price-name">씨파우더 <span style="font-size:11.5px; color:var(--ink-500); font-weight:600;">1회 기준</span></div>
+                <div class="price-sub">색소침착 · 여드름 붉은자국 · 피부결 · 잔주름 · 탄력</div>
               </div>
               <div class="price-val">250,000원</div>
             </div>
             <div class="price-row">
               <div>
-                <div class="price-name">등 케어 4회 패키지</div>
-                <div class="price-sub">집중 바디 트러블·예신 추천</div>
+                <div class="price-name">슈퍼젝션 · 히알 앰플</div>
+                <div class="price-sub">에스테틱 상위 1% 하이엔드 케어 · 1회 기준</div>
               </div>
-              <div class="price-val">600,000원</div>
+              <div class="price-val">350,000원</div>
             </div>
             <div class="price-row">
               <div>
-                <div class="price-name">양 팔 케어 (1회)</div>
-                <div class="price-sub">팔 모공각화증·거친 피부결 정리</div>
-              </div>
-              <div class="price-val">200,000원</div>
-            </div>
-            <div class="price-row">
-              <div>
-                <div class="price-name">팔 케어 3회 패키지</div>
-                <div class="price-sub">매끈한 팔 라인 집중 프로그램</div>
+                <div class="price-name">슈퍼젝션 · 엑소좀 / 레티나</div>
+                <div class="price-sub">에스테틱 상위 1% 하이엔드 케어 · 1회 기준</div>
               </div>
               <div class="price-val">400,000원</div>
             </div>
           </div>
 
+          <div class="price-panel" id="tab-maint">
+            <div class="price-row">
+              <div>
+                <div class="price-name">1:1 맞춤 관리 3회</div>
+                <div class="price-sub">1:1 맞춤 재등록 · 10% 할인</div>
+              </div>
+              <div class="price-val"><span class="price-strike">450,000원</span>405,000원</div>
+            </div>
+            <div class="price-row">
+              <div>
+                <div class="price-name">1:1 맞춤 관리 5회</div>
+                <div class="price-sub">1:1 맞춤 재등록 · 15% 할인</div>
+              </div>
+              <div class="price-val"><span class="price-strike">750,000원</span>637,500원</div>
+            </div>
+            <div class="price-row">
+              <div>
+                <div class="price-name">1:1 맞춤 관리 10회</div>
+                <div class="price-sub">1:1 맞춤 재등록 · 20% 할인</div>
+              </div>
+              <div class="price-val"><span class="price-strike">1,500,000원</span>1,200,000원</div>
+            </div>
+            <div class="notice-box">※ 모든 1:1 맞춤 관리는 당일 피부 컨디션에 맞춰 진행됩니다.</div>
+          </div>
+
+          <div class="price-panel" id="tab-body">
+            <div class="price-row">
+              <div>
+                <div class="price-name">등 관리 (1회)</div>
+                <div class="price-sub">등드름 압출 · 흔적 케어 · 화이트 스피큘 필링</div>
+              </div>
+              <div class="price-val">250,000원</div>
+            </div>
+            <div class="price-row">
+              <div>
+                <div class="price-name">양팔 관리 (1회)</div>
+                <div class="price-sub">팔 모공각화 · 오돌토돌한 피부결 집중 케어</div>
+              </div>
+              <div class="price-val">200,000원</div>
+            </div>
+            <div class="price-row">
+              <div>
+                <div class="price-name">등 4회 패키지</div>
+                <div class="price-sub">필링 2회 + 재생관리 2회 · 10만원 할인</div>
+              </div>
+              <div class="price-val"><span class="price-strike">700,000원</span>600,000원</div>
+            </div>
+            <div class="price-row">
+              <div>
+                <div class="price-name">양팔 3회 패키지</div>
+                <div class="price-sub">매끈한 바디결 집중 케어 · 5만원 할인</div>
+              </div>
+              <div class="price-val"><span class="price-strike">450,000원</span>400,000원</div>
+            </div>
+          </div>
+
+          <div class="price-panel" id="tab-mela">
+            <div class="price-name" style="font-size: 15.5px;">멜라 색소 지우개 <span style="font-weight:600; color:var(--ink-500); font-size:12px;">(멜라즈마)</span></div>
+            <p style="margin: 8px 0 12px; font-size: 13px; color: var(--ink-700); word-break: keep-all;">
+              기미·흑자·잡티처럼 피부 속 깊이 자리한 멜라닌 색소를, 피부 표면 손상 없이 선택적으로 정리하는 케어입니다.
+              햇빛·호르몬 변화·스트레스·생활습관 등으로 얼굴 양쪽에 대칭적으로 나타나는 색소 고민에 맞춰 진행합니다.
+            </p>
+            <ul class="guide-list">
+              <li>🩵 피부 표면 손상 없이 멜라닌 색소를 선택적으로</li>
+              <li>🩵 KC 인증 · 피부 안전성 테스트 완료 장비</li>
+              <li>🩵 방문 1:1 상담 후 피부 상태와 범위에 맞춰 진행</li>
+            </ul>
+          </div>
+
           <div class="price-panel" id="tab-member">
             <div class="price-row">
               <div>
-                <div class="price-name">금액 회원권 (프리미엄 / 실버 / 골드)</div>
-                <div class="price-sub">실버 +20만 · 골드 +30만 추가 적립 및 할인</div>
+                <div class="price-name">VIP 회원권</div>
+                <div class="price-sub">모든 관리 25% 할인가 적용 · +60만원 적립</div>
               </div>
-              <div class="price-val">110~330만원</div>
+              <div class="price-val">550만원</div>
             </div>
             <div class="price-row">
               <div>
-                <div class="price-name">여드름 유지 3회 / 5회 / 10회</div>
-                <div class="price-sub">꾸준한 피부 컨디션 유지</div>
+                <div class="price-name">골드 회원권</div>
+                <div class="price-sub">모든 관리 20% 할인가 적용 · +30만원 적립</div>
               </div>
-              <div class="price-val">40.5 / 63.7 / 120만원</div>
+              <div class="price-val">330만원</div>
             </div>
             <div class="price-row">
               <div>
-                <div class="price-name">슈퍼젝션 4회 (블루 / 레티나 / 엑소)</div>
-                <div class="price-sub">고기능 재생 집중 프로그램</div>
+                <div class="price-name">실버 회원권</div>
+                <div class="price-sub">모든 관리 15% 할인가 적용 · +20만원 적립</div>
               </div>
-              <div class="price-val">100 / 110 / 120만원</div>
+              <div class="price-val">220만원</div>
+            </div>
+            <div class="price-row">
+              <div>
+                <div class="price-name">프리미엄 회원권</div>
+                <div class="price-sub">모든 관리 5% 할인가 적용 · 적립 없음</div>
+              </div>
+              <div class="price-val">110만원</div>
+            </div>
+            <div class="notice-box">
+              유효기간은 회원권 작성일로부터 1년입니다. (부득이한 사유 시 정지 1회 사용 가능)<br />
+              직계가족과 함께 사용 가능합니다.
             </div>
           </div>
 
           <div class="notice-box">
             💡 네이버 <strong>알림받기 25만원 할인 쿠폰</strong> 및 <strong>카카오맵×톡채널 30% 할인</strong> 혜택도 함께 확인해 보세요. 경기지역화폐 사용 가능!
           </div>
+        </div>
+      </section>
+
+      <!-- Before & After Gallery -->
+      <section class="section" id="cases">
+        <div class="section-eyebrow">BEFORE &amp; AFTER</div>
+        <div class="section-head-row" style="margin-bottom: 10px;">
+          <h2 class="section-title">시술 전후 <span class="light">사진</span></h2>
+          <span class="section-right" id="caseCount">24컷</span>
+        </div>
+
+        <div class="filter-pills" role="tablist" aria-label="전후 사진 카테고리">
+          <button class="filter-btn active" data-filter="all" type="button">전체</button>
+          <button class="filter-btn" data-filter="acne" type="button">여드름·트러블</button>
+          <button class="filter-btn" data-filter="pore" type="button">블랙헤드·모공</button>
+          <button class="filter-btn" data-filter="red" type="button">예민·홍조</button>
+          <button class="filter-btn" data-filter="back" type="button">등드름</button>
+          <button class="filter-btn" data-filter="mela" type="button">색소 지우개</button>
+          <button class="filter-btn" data-filter="glow" type="button">피부결·광채</button>
+        </div>
+
+        <div class="case-grid" id="caseGrid">
+          <button class="case-card" type="button" data-cat="acne" data-caption="턱·목라인 반복 트러블" data-src="cases/acne_01.jpg">
+            <img class="case-thumb" src="cases/acne_01.jpg" alt="턱·목라인 반복 트러블 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>턱·목라인 반복 트러블</span><span class="tag">여드름</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="acne" data-caption="남성 볼 염증성 여드름" data-src="cases/acne_02.jpg">
+            <img class="case-thumb" src="cases/acne_02.jpg" alt="남성 볼 염증성 여드름 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>남성 볼 염증성 여드름</span><span class="tag">여드름</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="acne" data-caption="목·턱라인 트러블" data-src="cases/acne_03.jpg">
+            <img class="case-thumb" src="cases/acne_03.jpg" alt="목·턱라인 트러블 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>목·턱라인 트러블</span><span class="tag">여드름</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="acne" data-caption="이마 트러블" data-src="cases/acne_04.jpg">
+            <img class="case-thumb" src="cases/acne_04.jpg" alt="이마 트러블 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>이마 트러블</span><span class="tag">여드름</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="acne" data-caption="볼 트러블·홍조" data-src="cases/acne_05.jpg">
+            <img class="case-thumb" src="cases/acne_05.jpg" alt="볼 트러블·홍조 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>볼 트러블·홍조</span><span class="tag">여드름</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="acne" data-caption="미간 트러블" data-src="cases/acne_06.jpg">
+            <img class="case-thumb" src="cases/acne_06.jpg" alt="미간 트러블 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>미간 트러블</span><span class="tag">여드름</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="acne" data-caption="오른쪽 볼 여드름·자국" data-src="cases/acne_07.jpg">
+            <img class="case-thumb" src="cases/acne_07.jpg" alt="오른쪽 볼 여드름·자국 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>오른쪽 볼 여드름·자국</span><span class="tag">여드름</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="acne" data-caption="왼쪽 볼 여드름·자국" data-src="cases/acne_08.jpg">
+            <img class="case-thumb" src="cases/acne_08.jpg" alt="왼쪽 볼 여드름·자국 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>왼쪽 볼 여드름·자국</span><span class="tag">여드름</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="acne" data-caption="턱·볼 여드름" data-src="cases/acne_09.jpg">
+            <img class="case-thumb" src="cases/acne_09.jpg" alt="턱·볼 여드름 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>턱·볼 여드름</span><span class="tag">여드름</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="pore" data-caption="코 블랙헤드·모공" data-src="cases/pore_01.jpg">
+            <img class="case-thumb" src="cases/pore_01.jpg" alt="코 블랙헤드·모공 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>코 블랙헤드·모공</span><span class="tag">모공</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="pore" data-caption="코 블랙헤드·피지" data-src="cases/pore_02.jpg">
+            <img class="case-thumb" src="cases/pore_02.jpg" alt="코 블랙헤드·피지 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>코 블랙헤드·피지</span><span class="tag">모공</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="pore" data-caption="코 각질·블랙헤드 확대" data-src="cases/pore_03.jpg">
+            <img class="case-thumb" src="cases/pore_03.jpg" alt="코 각질·블랙헤드 확대 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>코 각질·블랙헤드 확대</span><span class="tag">모공</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="pore" data-caption="코 모공·피지 1" data-src="cases/pore_04.jpg">
+            <img class="case-thumb" src="cases/pore_04.jpg" alt="코 모공·피지 전후 사진 1" loading="lazy" />
+            <span class="case-cap"><span>코 모공·피지 1</span><span class="tag">모공</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="pore" data-caption="코 모공·피지 2" data-src="cases/pore_05.jpg">
+            <img class="case-thumb" src="cases/pore_05.jpg" alt="코 모공·피지 전후 사진 2" loading="lazy" />
+            <span class="case-cap"><span>코 모공·피지 2</span><span class="tag">모공</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="pore" data-caption="코 모공·피지 3" data-src="cases/pore_06.jpg">
+            <img class="case-thumb" src="cases/pore_06.jpg" alt="코 모공·피지 전후 사진 3" loading="lazy" />
+            <span class="case-cap"><span>코 모공·피지 3</span><span class="tag">모공</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="pore" data-caption="코 모공·피지 4" data-src="cases/pore_07.jpg">
+            <img class="case-thumb" src="cases/pore_07.jpg" alt="코 모공·피지 전후 사진 4" loading="lazy" />
+            <span class="case-cap"><span>코 모공·피지 4</span><span class="tag">모공</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="red" data-caption="볼 붉은기·트러블" data-src="cases/red_01.jpg">
+            <img class="case-thumb" src="cases/red_01.jpg" alt="볼 붉은기·트러블 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>볼 붉은기·트러블</span><span class="tag">홍조</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="red" data-caption="입·턱 주변 피부염·붉은기" data-src="cases/red_02.jpg">
+            <img class="case-thumb" src="cases/red_02.jpg" alt="입·턱 주변 피부염·붉은기 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>입·턱 주변 피부염·붉은기</span><span class="tag">홍조</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="red" data-caption="예민·홍조 3단계" data-src="cases/red_03.jpg">
+            <img class="case-thumb" src="cases/red_03.jpg" alt="예민·홍조 3단계 사진" loading="lazy" />
+            <span class="case-cap"><span>예민·홍조 3단계</span><span class="tag">홍조</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="back" data-caption="등드름 전후" data-src="cases/back_01.jpg">
+            <img class="case-thumb" src="cases/back_01.jpg" alt="등드름 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>등드름 전후</span><span class="tag">등드름</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="mela" data-caption="색소 지우개 전후 1" data-src="cases/mela_01.jpg">
+            <img class="case-thumb" src="cases/mela_01.jpg" alt="색소 지우개 전후 사진 1" loading="lazy" />
+            <span class="case-cap"><span>색소 지우개 전후 1</span><span class="tag">색소</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="mela" data-caption="색소 지우개 전후 2" data-src="cases/mela_02.jpg">
+            <img class="case-thumb" src="cases/mela_02.jpg" alt="색소 지우개 전후 사진 2" loading="lazy" />
+            <span class="case-cap"><span>색소 지우개 전후 2</span><span class="tag">색소</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="mela" data-caption="색소 지우개 전후 3" data-src="cases/mela_03.jpg">
+            <img class="case-thumb" src="cases/mela_03.jpg" alt="색소 지우개 전후 사진 3" loading="lazy" />
+            <span class="case-cap"><span>색소 지우개 전후 3</span><span class="tag">색소</span></span>
+          </button>
+          <button class="case-card" type="button" data-cat="glow" data-caption="피부결·광채" data-src="cases/glow_01.jpg">
+            <img class="case-thumb" src="cases/glow_01.jpg" alt="피부결·광채 전후 사진" loading="lazy" />
+            <span class="case-cap"><span>피부결·광채</span><span class="tag">피부결</span></span>
+          </button>
+        </div>
+
+        <div class="notice-box" style="margin-top: 12px;">
+          ※ 개인 피부 상태에 맞춰 1:1 관리로 진행되며, 효과는 개인차가 있을 수 있습니다.
+        </div>
+      </section>
+
+      <!-- Homecare Coaching -->
+      <section class="section" id="homecare">
+        <div class="section-eyebrow">1:1 HOMECARE COACHING</div>
+        <div class="section-head-row" style="margin-bottom: 10px;">
+          <h2 class="section-title">홈케어 <span class="light">코칭 안내</span></h2>
+          <span class="section-right">온·오프라인 누적 1만 건</span>
+        </div>
+
+        <div class="quote-card" style="margin-bottom: 14px;">
+          <p>
+            “<strong>에스테틱 관리가 20%라면, 집에서의 관리가 80%입니다.</strong>”<br />
+            샵에서 관리받는 시간은 일주일에 한두 시간뿐. 나머지 시간을 보내는 집에서의 루틴과 생활습관이 함께 교정되어야 피부가 근본적으로 좋아집니다. 솔벨르는 매장 관리에서 끝내지 않고, 세안 방법부터 화장품 사용법까지 현재 피부 상태에 맞춰 함께 코칭합니다.
+          </p>
+          <div class="quote-author">— 대표원장 김솔빈</div>
+        </div>
+
+        <div class="section-eyebrow" style="margin-bottom: 8px;">3-STEP SKIN COUNSELING</div>
+        <div class="step-list" style="margin-bottom: 14px;">
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div>
+              <p class="step-title">컨디션 진단 &amp; 분석</p>
+              <p class="step-desc">수분·유분 밸런스, 모공 깊이, 피지 분비량, 각질 상태, 색소·홍조 분포, 피부 온도까지 세밀하게 측정합니다.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div>
+              <p class="step-title">스킨 카운셀링</p>
+              <p class="step-desc">여드름 주기, 생리·스트레스 연관성, 약 복용, 홈케어 습관, 케어·제품 사용 이력을 체크해 트러블의 근본 원인을 찾아냅니다.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div>
+              <p class="step-title">맞춤 관리 &amp; 홈케어 루틴 설계</p>
+              <p class="step-desc">진단 결과를 바탕으로 피부 컨디션 리듬에 맞는 관리 주기·프로그램·홈케어 제품을 조합합니다. 방문하지 않는 날에도 온라인으로 피부 상태를 주기적으로 점검하며 코칭합니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="sig-eyebrow">
+            <span>HOMECARE STORE</span>
+            <span class="sig-badge">파메스테틱 공식 인증점</span>
+          </div>
+          <h3 class="sig-name" style="font-size: 15.5px;">구매 &amp; 1:1 코칭 받는 방법</h3>
+          <ol class="howto-list">
+            <li>아래 <strong>인포크 스토어</strong>에서 회원가입 후 제품을 구매합니다.</li>
+            <li>구매 시 추천인코드 <strong>szllexgodo</strong>를 입력해 주세요. (구매 후 가이드 요청 필수)</li>
+            <li>구매 후 <strong>카카오채널 채팅</strong>으로 1:1 홈코칭(가이드)을 요청합니다.</li>
+          </ol>
+
+          <div class="code-chip">
+            <div>
+              <div class="label">추천인코드</div>
+              <div class="code" id="refCode">szllexgodo</div>
+            </div>
+            <button class="copy-btn" id="copyCodeBtn" type="button">📋 복사</button>
+          </div>
+
+          <div class="map-btns" style="margin-top: 0;">
+            <a class="btn btn-primary" href="https://link.inpock.co.kr/solbelle" target="_blank" rel="noopener">인포크 스토어 가기</a>
+            <a class="btn btn-kakao" href="http://pf.kakao.com/_NEhxaG/chat" target="_blank" rel="noopener">💬 카톡 1:1 코칭</a>
+          </div>
+
+          <div class="notice-box">
+            ※ 구매만 하는 게 끝이 아니에요. 같은 제품이라도 <strong>피부 상태에 따라 사용법과 사용 주기가 달라지기</strong> 때문에, 기존에 쓰던 제품과 성분이 충돌할 수 있어요. 구매 후 꼭 1:1 코칭을 받고 사용해 주세요.
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="section-eyebrow">FREQUENTLY ASKED QUESTIONS</div>
+        <div class="section-head-row" style="margin-bottom: 10px;">
+          <h2 class="section-title">자주 묻는 <span class="light">질문</span></h2>
+          <span class="section-right">원장님 Q&amp;A</span>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>압출 후 흉터·자국이 남지 않나요?</summary>
+            <p class="faq-a">압출 후 붉은 기는 일시적일 수 있지만, 일주일 이상 지속되는 흉터는 압출 과정에서 조직 구조를 무너뜨렸기 때문입니다. 솔벨르는 조직을 손상시키지 않는 정밀 추출 기법을 사용하여 자극을 최소화합니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>1회만 받아도 효과가 있나요?</summary>
+            <p class="faq-a">한 번의 시술로도 개선 효과는 있지만, 이를 ‘완성 단계’로 보기는 어렵습니다. 여드름은 피지선 구조·염증 주기·장벽까지 얽힌 문제라, 진짜 변화는 피부가 스스로 회복하는 힘을 만드는 루틴에서 시작됩니다. 솔벨르는 1회 체험 후 경과를 분석해 루틴을 설계합니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>몇 회 받으면 눈에 띄게 좋아지나요?</summary>
+            <p class="faq-a">평균적으로 3~5회차부터 눈에 띄게 달라집니다. 피부 속에는 약 90일 주기로 순환하며 올라올 내재된 여드름이 존재하기 때문에, 솔벨르는 이 90일 주기를 기준으로 ① 염증 진정 → ② 피지선 밸런스 조절 → ③ 내재 여드름 순환 차단의 3단계 루틴을 설계합니다. 청소년 때부터 이어진 성인 여드름은 평균 6개월 이상, 원래 피부가 괜찮았는데 갑자기 올라온 경우는 평균 3개월 정도의 꾸준한 관리가 필요합니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>6회 패키지는 매번 같은 관리를 받나요?</summary>
+            <p class="faq-a">정해진 프로그램을 6회 반복하는 방식이 아닙니다. 첫 방문 상담 후 그날그날 피부 컨디션에 맞춰 관리가 달라집니다. 압출이 필요한 날에는 피지·좁쌀을 정리하고, 예민하거나 붉은 날에는 진정·장벽 관리, 필요에 따라 필링·재생 관리를 조합합니다. 압출만 단독으로 진행하는 관리는 없으며, 문제성 피부 관리에 필요한 압출은 기본 포함됩니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>홈케어 코칭은 꼭 필요한가요?</summary>
+            <p class="faq-a">고객님의 선택이지만, 선택에 따라 관리의 변화 속도는 달라집니다. 에스테틱 관리가 20%라면 집에서의 관리가 80%입니다. 장벽 상태·생활 습관·관리 주기를 모두 고려해 가장 부담 없이 실천 가능한 맞춤 루틴으로 안내드립니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>여드름 압출은 언제 받는 게 좋나요?</summary>
+            <p class="faq-a">붉게 튀어나오기만 하고 통증이 있는 초기 단계보다는, 피지가 노랗게 익어 중심부에 면포가 명확하게 보일 때 진행하는 것이 가장 좋습니다. 만졌을 때 단단하고 통증이 심한 화농성 상태에서는 억지로 건드리지 말고 모공이 열릴 때까지 기다려야 손상을 줄일 수 있습니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>압출 주기는 어떻게 설정하는 게 좋나요?</summary>
+            <p class="faq-a">대개 주 1회에서 2주에 1회 정도 방문하시는 것을 권장합니다. 염증이 심한 시기에는 간격을 조금 좁혀 집중 관리를 진행하고, 상태가 호전됨에 따라 3주에서 4주 단위로 늘려가며 유지 관리하시는 것이 현명합니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>압출 후 재발을 줄이려면 어떻게 해야 하나요?</summary>
+            <p class="faq-a">각질이 모공을 막지 않도록 주기적인 수분 관리가 병행되어야 합니다. 손으로 얼굴을 자주 만지는 습관을 고치고, 기름진 음식 섭취를 줄이고 충분한 수면을 취해 주세요. 솔벨르에서는 세안 습관과 스킨케어 루틴을 모바일로 실시간 코칭해 드립니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>피부과 약을 먹고 있는데 병행이 가능할까요?</summary>
+            <p class="faq-a">가능합니다. 단, 현재 복용·치료 상태를 꼭 알려주세요. 피부과 치료는 염증을 단기간에 억제하지만 장벽이 약해지고 속 수분이 줄어드는 부작용이 자주 발생합니다. 솔벨르에서는 치료 후에도 자극 없이 수분 밸런스를 회복시키는 루틴을 설계해 드립니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>여드름이 다 사라지면 관리는 안 받아도 되나요?</summary>
+            <p class="faq-a">그 이후 관리는 고객님의 선택입니다. 목표는 홈케어로도 유지 가능한 피부로 ‘졸업’시키는 것입니다. 이 시기에는 케어 주기를 점점 넓혀가며 피부가 스스로 안정될 수 있도록 루틴을 조정해 드립니다. 솔벨르의 케어는 ‘의존’이 아닌 ‘자립’을 목표로 합니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>슈퍼젝션은 몇 회 받아야 하고, 시술 후 일상생활은 괜찮나요?</summary>
+            <p class="faq-a">1회만으로도 즉각적인 효과가 나타나며, 최소 3~6회를 권장합니다. 멍이나 피는 나지 않고, 붉은기나 따가움은 피부 상태에 따라 1~3일 정도 갈 수 있습니다. 속광과 빵빵함은 시술 직후 바로 느끼실 수 있어요.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q-mark">Q.</span>예약은 어떻게 하나요?</summary>
+            <p class="faq-a">네이버 예약 또는 카카오톡 채널 「솔벨르에스테틱」으로 가능합니다. 신규 고객님은 첫 방문 시 피부 정밀 진단 + 1:1 상담 포함 루틴 설계가 진행됩니다. 당일 예약은 어렵고, 최소 1주 전 예약 시 가장 빠른 내원이 가능합니다. (오후 6시 이후·토요일은 최소 2주 전 예약을 권장합니다.)</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- Booking & Deposit -->
+      <section class="section" id="booking">
+        <div class="section-eyebrow">BOOKING &amp; DEPOSIT</div>
+        <div class="section-head-row" style="margin-bottom: 10px;">
+          <h2 class="section-title">예약 · 예약금 <span class="light">안내</span></h2>
+          <span class="section-right">100% 사전 예약제</span>
+        </div>
+
+        <div class="pay-card">
+          <span class="pay-badge">예약금 20,000원</span>
+          <div class="pay-bank" id="acctNum">농협 351-8504-3370-13</div>
+          <div class="pay-holder">예금주 김솔빈</div>
+          <p class="pay-desc">위 계좌로 예약금 2만원 입금해 주시면 예약이 확정됩니다.</p>
+          <button class="btn" id="copyAcctBtn" type="button" style="width: 100%; min-height: 40px; font-size: 12.5px; background: #7CC0E8; color: #132332; font-weight: 800; margin-top: 10px;">📋 계좌번호 복사하기</button>
+        </div>
+
+        <div class="card" style="margin-top: 12px; padding: 4px 16px;">
+          <div class="rule-list">
+            <div class="rule-item">
+              <div class="rule-num">01</div>
+              <div>
+                <p class="rule-title">예약 변경 · 취소 안내</p>
+                <p class="rule-text">예약 변경은 최소 하루 전까지 가능하며, 당일 취소 및 변경의 경우 예약금 환불이 어려운 점 양해 부탁드립니다.</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <div class="rule-num">02</div>
+              <div>
+                <p class="rule-title">회원권 결제 시 예약금 차감</p>
+                <p class="rule-text">회원권 결제 시 예약금은 방문 후 시술 금액에서 차감되어 결제됩니다.</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <div class="rule-num">03</div>
+              <div>
+                <p class="rule-title">예약 시간 준수 부탁드립니다</p>
+                <p class="rule-text">예약 시간에 늦으실 경우 다음 케어에 영향을 줄 수 있어 부득이하게 단축 관리로 진행될 수 있으니, 가급적 예약 시간에 맞춰 방문 부탁드립니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 12px; border-color: var(--sky-200); background: var(--sky-50);">
+          <p style="margin: 0 0 4px; font-size: 14px; font-weight: 800; color: var(--ink-900);">첫 방문 전, 사전 시술 상담지를 미리 작성해 주세요</p>
+          <p style="margin: 0 0 12px; font-size: 12.5px; color: var(--ink-700); word-break: keep-all;">미리 작성해 오시면 1:1 정밀 상담과 피부 판독이 더 꼼꼼하고 빠르게 진행됩니다.</p>
+          <a class="btn btn-primary" style="width: 100%; min-height: 50px; font-size: 14px;" href="https://kimsolbeen.github.io/solbelle_chart/" target="_blank" rel="noopener">📝 방문 전 사전 시술 상담지 작성하기</a>
+        </div>
+
+        <div class="card" style="margin-top: 12px;">
+          <div class="sig-eyebrow">
+            <span>MEET DOBU</span>
+            <span class="sig-badge">🐶 강아지 안내</span>
+          </div>
+          <h3 class="sig-name" style="font-size: 15.5px;">솔벨르의 순한 친구, ‘두부’가 있어요</h3>
+          <p class="sig-desc" style="font-size: 13px;">
+            샵에 귀여운 강아지 <strong>두부</strong>가 가끔 함께 출근해요. 두부는 짖지 않고 사람을 무척 좋아하는 엄청 순하고 얌전한 아이이며, 편안하게 관리받으실 수 있도록 관리실과 구분된 공간에 지내고 있어요.
+          </p>
+          <p class="sig-desc" style="font-size: 13px; margin-top: 8px;">
+            강아지 알레르기가 있으시거나 강아지를 무서워하시는 분은 예약 시 미리 편하게 말씀해 주세요. 불편함이 없도록 더욱 세심하게 신경 써 드릴게요. 🫶
+          </p>
         </div>
       </section>
 
@@ -1330,7 +2067,7 @@
 
       <!-- Holiday Calendar -->
       <section class="section" id="holiday">
-        <div class="section-eyebrow">OPENING HOURS & HOLIDAY</div>
+        <div class="section-eyebrow">OPENING HOURS &amp; HOLIDAY</div>
         <div class="section-head-row" style="margin-bottom: 10px;">
           <h2 class="section-title">영업시간 · 휴무표</h2>
           <span class="section-right">2시간 예약 텀</span>
@@ -1356,9 +2093,9 @@
 
       <!-- Location -->
       <section class="section" id="location">
-        <div class="section-eyebrow">LOCATION & PARKING</div>
+        <div class="section-eyebrow">LOCATION &amp; PARKING</div>
         <div class="section-head-row" style="margin-bottom: 10px;">
-          <h2 class="section-title">오시는 길</h2>
+          <h2 class="section-title">오시는 길 <span class="light">· 주차</span></h2>
         </div>
 
         <div class="card">
@@ -1369,8 +2106,8 @@
 
           <ul class="guide-list">
             <li>🚇 <strong>지하철</strong> 에버라인 용인중앙시장역 3번 출구 도보 518m</li>
-            <li>🛗 <strong>매장 찾기</strong> 상가 전용 엘리베이터 2층 하차 → 오른쪽 복도 끝 ‘솔벨르’</li>
-            <li>🚗 <strong>주차 안내</strong> 건물 내 지하주차장 최대 2시간 무료 등록</li>
+            <li>🛗 <strong>상가 전용 입구</strong> 건물 내 오피스텔 전용 / 상가 전용 엘리베이터가 분리되어 있어요. 상가 전용 입구로 들어오셔서 엘리베이터를 이용해 <strong>2층에서 내려주세요.</strong> 내리신 후 문을 나오면 <strong>오른쪽 방향 복도 끝</strong>, 바로 솔벨르입니다.</li>
+            <li>🚗 <strong>주차 안내</strong> 건물 내 지하 주차장 이용 · <strong>최대 2시간 무료 등록</strong></li>
             <li>🐶 <strong>편의</strong> 반려동물 동반 가능 · 경기지역화폐 결제 가능</li>
           </ul>
 
@@ -1403,7 +2140,7 @@
           </a>
           <a class="channel-link" href="https://blog.naver.com/solbelle_" target="_blank" rel="noopener">
             <strong>📝 네이버 블로그</strong>
-            <span>피부 Q&A · 상세 후기</span>
+            <span>피부 Q&amp;A · 상세 후기</span>
           </a>
         </div>
       </section>
@@ -1437,7 +2174,7 @@
         <ul class="event-meta">
           <li>기존 첫방문 할인가(65만원)에서 <strong>5만원 추가 할인</strong></li>
           <li>꼼꼼 압출 · 피지/각질 · 블랙헤드 · 수분진정 맞춤 구성</li>
-          <li>신규 고객 한정 · 현금가 기준 (부가세 10% 별도)</li>
+          <li>신규 고객 한정 · 현금가 기준</li>
         </ul>
         <a class="btn btn-primary" style="width:100%;" href="https://m.place.naver.com/place/1489661617/booking?entry=ple" target="_blank" rel="noopener">연말 혜택으로 예약하기</a>
         <div class="modal-footer">
@@ -1445,6 +2182,21 @@
           <button class="text-btn" id="closeModalBtn" type="button" style="color: var(--ink-900);">닫기 ✕</button>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- Before & After Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="시술 전후 사진 크게 보기">
+    <div class="lb-top">
+      <span id="lbCount">1 / 24</span>
+      <button class="lb-close" id="lbClose" type="button" aria-label="닫기">✕</button>
+    </div>
+    <img class="lb-img" id="lbImg" src="" alt="솔벨르 시술 전후 사진" />
+    <div class="lb-cap" id="lbCap"></div>
+    <div class="lb-nav">
+      <button class="lb-arrow" id="lbPrev" type="button" aria-label="이전 사진">‹</button>
+      <span class="lb-count">좌우로 넘겨보세요</span>
+      <button class="lb-arrow" id="lbNext" type="button" aria-label="다음 사진">›</button>
     </div>
   </div>
 
@@ -1461,7 +2213,134 @@
       });
     });
 
+    // Toast helpers
+    const toast = document.getElementById('toast');
+    let toastTimer = null;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    async function copyText(text, sourceEl) {
+      let copied = false;
+      try {
+        if (window.navigator && window.navigator['clipboard'] && window.navigator['clipboard'].writeText) {
+          await window.navigator['clipboard'].writeText(text);
+          copied = true;
+        }
+      } catch (e) {}
+      if (!copied && sourceEl) {
+        const range = document.createRange();
+        range.selectNodeContents(sourceEl);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      }
+      return copied;
+    }
+
+    // Copy Address
+    document.getElementById('copyAddrBtn').addEventListener('click', async () => {
+      const addrEl = document.getElementById('shopAddr');
+      const copied = await copyText(addrEl.textContent.trim(), addrEl);
+      showToast(copied ? '주소가 복사되었어요!' : '주소가 선택되었어요. 길게 눌러 복사해 주세요!');
+    });
+
+    // Copy Deposit Account
+    document.getElementById('copyAcctBtn').addEventListener('click', async () => {
+      const acctEl = document.getElementById('acctNum');
+      const copied = await copyText(acctEl.textContent.trim(), acctEl);
+      showToast(copied ? '계좌번호가 복사되었어요!' : '계좌번호가 선택되었어요. 길게 눌러 복사해 주세요!');
+    });
+
+    // Copy Referral Code
+    document.getElementById('copyCodeBtn').addEventListener('click', async () => {
+      const codeEl = document.getElementById('refCode');
+      const copied = await copyText(codeEl.textContent.trim(), codeEl);
+      showToast(copied ? '추천인코드가 복사되었어요!' : '추천인코드가 선택되었어요. 길게 눌러 복사해 주세요!');
+    });
+
+    // Before & After Gallery filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const caseCards = Array.from(document.querySelectorAll('.case-card'));
+    const caseCount = document.getElementById('caseCount');
+
+    function applyFilter(f) {
+      filterBtns.forEach(b => b.classList.toggle('active', b.dataset.filter === f));
+      caseCards.forEach(c => {
+        c.style.display = (f === 'all' || c.dataset.cat === f) ? '' : 'none';
+      });
+      const visible = caseCards.filter(c => c.style.display !== 'none').length;
+      caseCount.textContent = visible + '컷';
+    }
+
+    filterBtns.forEach(b => {
+      b.addEventListener('click', () => applyFilter(b.dataset.filter));
+    });
+
+    // Lightbox
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCap = document.getElementById('lbCap');
+    const lbCount = document.getElementById('lbCount');
+    let lbList = [];
+    let lbIdx = 0;
+
+    function renderLightbox() {
+      const c = lbList[lbIdx];
+      if (!c) return;
+      lbImg.src = c.dataset.src;
+      lbImg.alt = c.dataset.caption + ' 전후 사진';
+      lbCap.textContent = c.dataset.caption;
+      lbCount.textContent = (lbIdx + 1) + ' / ' + lbList.length;
+    }
+
+    function openLightbox(card) {
+      lbList = caseCards.filter(c => c.style.display !== 'none');
+      lbIdx = lbList.indexOf(card);
+      if (lbIdx < 0) lbIdx = 0;
+      renderLightbox();
+      lb.classList.add('open');
+    }
+
+    function stepLightbox(d) {
+      if (!lbList.length) return;
+      lbIdx = (lbIdx + d + lbList.length) % lbList.length;
+      renderLightbox();
+    }
+
+    caseCards.forEach(c => c.addEventListener('click', () => openLightbox(c)));
+    document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('open'));
+    document.getElementById('lbPrev').addEventListener('click', () => stepLightbox(-1));
+    document.getElementById('lbNext').addEventListener('click', () => stepLightbox(1));
+    lb.addEventListener('click', e => {
+      if (e.target === lb) lb.classList.remove('open');
+    });
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') lb.classList.remove('open');
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+      if (e.key === 'ArrowRight') stepLightbox(1);
+    });
+
+    let touchX = null;
+    lb.addEventListener('touchstart', e => {
+      if (e.touches && e.touches.length) touchX = e.touches[0].clientX;
+    }, { passive: true });
+    lb.addEventListener('touchend', e => {
+      if (touchX === null) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      touchX = null;
+      if (Math.abs(dx) > 40) stepLightbox(dx < 0 ? 1 : -1);
+    }, { passive: true });
+
     // Holiday Calendar
+    const now = new Date();
+    const todayKey = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0');
+    const todayDate = now.getDate();
+
     const calendars = {
       '2026-12': {
         title: '2026년 12월',
@@ -1469,7 +2348,7 @@
         month: 11,
         days: 31,
         closed: { 25: '성탄휴무' },
-        today: 21
+        today: null
       },
       '2027-01': {
         title: '2027년 1월',
@@ -1480,6 +2359,8 @@
         today: null
       }
     };
+
+    if (calendars[todayKey]) calendars[todayKey].today = todayDate;
 
     function renderCalendar(key) {
       const cfg = calendars[key];
@@ -1507,38 +2388,16 @@
       grid.innerHTML = html;
     }
 
-    renderCalendar('2026-12');
+    const initialCal = calendars[todayKey] ? todayKey : '2026-12';
     document.querySelectorAll('.cal-switch button').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.month === initialCal);
       btn.addEventListener('click', () => {
         document.querySelectorAll('.cal-switch button').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         renderCalendar(btn.dataset.month);
       });
     });
-
-    // Copy Address
-    document.getElementById('copyAddrBtn').addEventListener('click', async () => {
-      const addrEl = document.getElementById('shopAddr');
-      const addr = addrEl.textContent;
-      const toast = document.getElementById('toast');
-      let copied = false;
-      try {
-        if (window.navigator && window.navigator['clipboard']) {
-          await window.navigator['clipboard'].writeText(addr);
-          copied = true;
-        }
-      } catch (e) {}
-      if (!copied) {
-        const range = document.createRange();
-        range.selectNodeContents(addrEl);
-        const sel = window.getSelection();
-        sel.removeAllRanges();
-        sel.addRange(range);
-      }
-      toast.textContent = copied ? '주소가 복사되었어요!' : '주소가 선택되었어요. 길게 눌러 복사해 주세요!';
-      toast.classList.add('show');
-      setTimeout(() => toast.classList.remove('show'), 2200);
-    });
+    renderCalendar(initialCal);
 
     // Event Modal
     const modal = document.getElementById('eventModal');
